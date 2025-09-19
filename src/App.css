@@ -1,7 +1,16 @@
 @import "tailwindcss";
+@plugin "daisyui";
 
 #root {
   --button-text: #100F0F;
   --button-bg: #FFC107;
+  --dark-1: #100F0F;
   --dark-2: #403F3F;
+  --dark-3: #706F6F;
+}
+
+/* In your styles.css file or a <style> block */
+.modal-full-width .modal-box {
+  width: 100% !important;
+  max-width: 100% !important;
 }
