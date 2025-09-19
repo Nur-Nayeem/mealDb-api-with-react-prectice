@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+#root {
+  --button-text: #100F0F;
+  --button-bg: #FFC107;
+  --dark-2: #403F3F;
+}
